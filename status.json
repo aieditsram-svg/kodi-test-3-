@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-28 23:52 UTC",
-  "fingerprint": "16bd581a8b14880ee782a9ceefba30e5",
-  "total": 1904,
-  "working": 1722,
-  "in_grace_period": 12,
-  "dead": 182,
-  "hd_channels": 682,
+  "updated_at": "2026-11-29 04:00 UTC",
+  "fingerprint": "f41d578a6c5dba8e972685cf92a85c5e",
+  "total": 1906,
+  "working": 1721,
+  "in_grace_period": 17,
+  "dead": 185,
+  "hd_channels": 683,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 106,
-      "working": 91,
+      "working": 90,
       "hd": 45
     },
     "Bhojpuri": {
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 745,
-      "working": 676,
-      "hd": 245
+      "working": 674,
+      "hd": 244
     },
     "Kannada": {
       "total": 72,
@@ -73,14 +73,14 @@
       "hd": 13
     },
     "Other": {
-      "total": 30,
-      "working": 22,
-      "hd": 14
+      "total": 32,
+      "working": 24,
+      "hd": 15
     },
     "Punjabi": {
       "total": 168,
       "working": 156,
-      "hd": 56
+      "hd": 57
     },
     "Santali": {
       "total": 2,
@@ -160,6 +160,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Apna Punjab TV (720p)",
+      "url": "https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Aradana TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/AradanaTV/index.m3u8",
       "reason": "HTTP 404"
@@ -228,6 +233,11 @@
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "BSTV (720p)",
+      "url": "https://zkpywwqbybeg-hls-live.5centscdn.com/bstv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "CCTV Kunnamkulam (720p)",
@@ -818,6 +828,11 @@
       "name": "Soham TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSOHAMTV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Sony Aath (1080p)",
+      "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Sony Aath (576p)",
