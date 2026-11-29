@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-29 13:02 UTC",
-  "fingerprint": "cef883f1297e2bbda5e61c5add85d99f",
+  "updated_at": "2026-11-29 21:15 UTC",
+  "fingerprint": "2f5f985c375b6caa1ea3457b9f47e550",
   "total": 1906,
   "working": 1720,
-  "in_grace_period": 46,
+  "in_grace_period": 41,
   "dead": 186,
-  "hd_channels": 682,
+  "hd_channels": 683,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 745,
-      "working": 675,
+      "working": 674,
       "hd": 243
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 149,
-      "working": 131,
-      "hd": 54
+      "working": 132,
+      "hd": 55
     },
     "Marathi": {
       "total": 46,
@@ -178,6 +178,11 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "B4U Kadak (576p)",
+      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "B4U Movies (576p)",
@@ -497,7 +502,7 @@
     {
       "name": "India News Punjab/Himachal (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINDIANEWSPBHPJ&K/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "INews (576p)",
@@ -863,11 +868,6 @@
       "name": "Starnet (480p)",
       "url": "https://5a1178b42cc03.streamlock.net/8220/8220/playlist.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
