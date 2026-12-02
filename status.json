@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01 19:54 UTC",
-  "fingerprint": "f79e4fdf7cc903c5be4eca5c7e2d9b01",
-  "total": 1844,
+  "updated_at": "2026-12-02 15:51 UTC",
+  "fingerprint": "de232ca449d47bdc22bc09932b33bfa6",
+  "total": 1840,
   "working": 1681,
-  "in_grace_period": 45,
-  "dead": 163,
-  "hd_channels": 678,
+  "in_grace_period": 18,
+  "dead": 159,
+  "hd_channels": 677,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -30,7 +30,7 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 54
+      "hd": 55
     },
     "Gujarati": {
       "total": 48,
@@ -38,9 +38,9 @@
       "hd": 20
     },
     "Hindi": {
-      "total": 714,
-      "working": 637,
-      "hd": 239
+      "total": 713,
+      "working": 638,
+      "hd": 237
     },
     "Kannada": {
       "total": 69,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 135,
-      "hd": 58
+      "working": 134,
+      "hd": 57
     },
     "Marathi": {
       "total": 45,
@@ -93,9 +93,9 @@
       "hd": 71
     },
     "Telugu": {
-      "total": 184,
+      "total": 181,
       "working": 169,
-      "hd": 62
+      "hd": 63
     },
     "Urdu": {
       "total": 21,
@@ -168,11 +168,6 @@
       "name": "B4U Kadak (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "B4U Movies (576p)",
@@ -296,11 +291,6 @@
     },
     {
       "name": "ETV Cinema HD (1080p)",
-      "url": "https://d27zlkxhgwrfgo.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264_cloud_in/index.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "ETV Cinema HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVCINEMA/index.m3u8",
       "reason": "HTTP 404"
     },
@@ -316,18 +306,8 @@
     },
     {
       "name": "ETV Plus HD (1080p)",
-      "url": "https://d12ee3o8yfkkhd.cloudfront.net/c6a4b411295f47f48c908d2ac0605bad/index.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "ETV Plus HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVPLUS/index.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "ETV Telangana (1080p)",
-      "url": "https://d37d7pfp7vjqhh.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_TS_H264_cloud_in/index.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "ETV Telangana (1080p)",
@@ -408,11 +388,6 @@
       "name": "Goldmines Bollywood",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/tracks-v2a1/mono.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Goldmines Movies (576p)",
-      "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Good News Today (720p)",
@@ -605,6 +580,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -775,6 +755,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
@@ -863,11 +848,6 @@
       "name": "Win TV (576p)",
       "url": "https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "YRF Music (1080p)",
-      "url": "https://d14c63magvk61v.cloudfront.net/strm/channels/yrfmusic/master.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "Zee Bharat (576p)",
