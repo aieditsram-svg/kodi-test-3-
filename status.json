@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-02 15:51 UTC",
-  "fingerprint": "de232ca449d47bdc22bc09932b33bfa6",
-  "total": 1840,
-  "working": 1681,
-  "in_grace_period": 18,
-  "dead": 159,
+  "updated_at": "2026-12-03 17:33 UTC",
+  "fingerprint": "319bfd5a775301fb5570f03b2e8b25f6",
+  "total": 1841,
+  "working": 1678,
+  "in_grace_period": 19,
+  "dead": 163,
   "hd_channels": 677,
   "languages": {
     "Assamese": {
@@ -39,12 +39,12 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 638,
+      "working": 633,
       "hd": 237
     },
     "Kannada": {
       "total": 69,
-      "working": 64,
+      "working": 63,
       "hd": 27
     },
     "Konkani": {
@@ -53,13 +53,13 @@
       "hd": 1
     },
     "Malayalam": {
-      "total": 145,
+      "total": 146,
       "working": 134,
       "hd": 57
     },
     "Marathi": {
       "total": 45,
-      "working": 44,
+      "working": 43,
       "hd": 19
     },
     "Nepali": {
@@ -89,12 +89,12 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 148,
+      "working": 147,
       "hd": 71
     },
     "Telugu": {
       "total": 181,
-      "working": 169,
+      "working": 168,
       "hd": 63
     },
     "Urdu": {
@@ -165,9 +165,19 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "B4U Kadak (1080p)",
+      "url": "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "B4U Kadak (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "B4U Movies (1080p)",
+      "url": "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "B4U Movies (576p)",
@@ -178,6 +188,11 @@
       "name": "B4U Movies (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "B4U Music (1080p)",
+      "url": "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "B4U Music (576p)",
@@ -363,11 +378,6 @@
       "name": "Food Food (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HFOODFOOD/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Goldmines (576p)",
-      "url": "https://tvsen6.aynaott.com/hKrngve2/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Goldmines 2 (576p)",
@@ -580,6 +590,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1 India (576p)",
       "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
       "reason": "HTTP 404"
@@ -605,6 +620,11 @@
       "reason": "URLError"
     },
     {
+      "name": "News 24 (576p)",
+      "url": "https://tvsen5.aynaott.com/News24/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
@@ -613,6 +633,11 @@
       "name": "NewsX World (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSXWORLD/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Nickelodeon",
+      "url": "http://103.148.210.190:8000/play/a0zu",
+      "reason": "URLError"
     },
     {
       "name": "Peace of Mind TV (576p)",
@@ -693,11 +718,6 @@
       "name": "Sangeet Bangla (576p)",
       "url": "http://103.165.93.31:8095/sangeetBangla/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sangeet Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Sansad TV 1 HD (1080p)",
