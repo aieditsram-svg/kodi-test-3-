@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-03 17:33 UTC",
-  "fingerprint": "319bfd5a775301fb5570f03b2e8b25f6",
-  "total": 1841,
-  "working": 1678,
-  "in_grace_period": 19,
-  "dead": 163,
-  "hd_channels": 677,
+  "updated_at": "2026-12-04 09:16 UTC",
+  "fingerprint": "b5b3d841c69873d0d9db62274bb6ef56",
+  "total": 1840,
+  "working": 1675,
+  "in_grace_period": 30,
+  "dead": 165,
+  "hd_channels": 673,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -30,7 +30,7 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 55
+      "hd": 54
     },
     "Gujarati": {
       "total": 48,
@@ -38,9 +38,9 @@
       "hd": 20
     },
     "Hindi": {
-      "total": 713,
-      "working": 633,
-      "hd": 237
+      "total": 712,
+      "working": 632,
+      "hd": 236
     },
     "Kannada": {
       "total": 69,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 134,
-      "hd": 57
+      "working": 132,
+      "hd": 56
     },
     "Marathi": {
       "total": 45,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 161,
       "working": 153,
-      "hd": 56
+      "hd": 55
     },
     "Santali": {
       "total": 2,
@@ -128,6 +128,11 @@
       "name": "ABP News (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/326226352?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "AJ Net News (576p)",
+      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -230,9 +235,19 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Bharat Samachar (576p)",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
+      "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Chintpurni Live (360p)",
@@ -590,16 +605,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Network 10 (576p)",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "News 1 India (576p)",
-      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -618,11 +623,6 @@
       "name": "News 24 (576p)",
       "url": "http://tvsen5.aynascope.net/News24/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "News 24 (576p)",
-      "url": "https://tvsen5.aynaott.com/News24/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "News Nation (576p)",
@@ -770,6 +770,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sony Sports Ten 3 Hindi (1080p)",
+      "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
@@ -798,6 +803,11 @@
       "name": "T News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HTNEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Taaza TV (576p)",
+      "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Taaza TV (576p)",
