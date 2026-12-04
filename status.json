@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04 09:16 UTC",
-  "fingerprint": "b5b3d841c69873d0d9db62274bb6ef56",
+  "updated_at": "2026-12-04 18:02 UTC",
+  "fingerprint": "da2b9e126c18563c63e4bae810aae6a2",
   "total": 1840,
-  "working": 1675,
-  "in_grace_period": 30,
-  "dead": 165,
-  "hd_channels": 673,
+  "working": 1674,
+  "in_grace_period": 24,
+  "dead": 166,
+  "hd_channels": 671,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -34,13 +34,13 @@
     },
     "Gujarati": {
       "total": 48,
-      "working": 46,
-      "hd": 20
+      "working": 45,
+      "hd": 19
     },
     "Hindi": {
       "total": 712,
-      "working": 632,
-      "hd": 236
+      "working": 633,
+      "hd": 234
     },
     "Kannada": {
       "total": 69,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 161,
       "working": 153,
-      "hd": 55
+      "hd": 56
     },
     "Santali": {
       "total": 2,
@@ -94,7 +94,7 @@
     },
     "Telugu": {
       "total": 181,
-      "working": 168,
+      "working": 167,
       "hd": 63
     },
     "Urdu": {
@@ -123,6 +123,11 @@
       "name": "Aakaash Aath (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "ABN Andhra Jyoti (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/ABNAJ/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "ABP News (576p)",
@@ -625,6 +630,11 @@
       "reason": "URLError"
     },
     {
+      "name": "News Capital Market (1080p)",
+      "url": "https://newscapital.com/hls/stream.m3u8?token=Nc360PermanentSecureKey987",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
@@ -780,11 +790,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
@@ -803,11 +808,6 @@
       "name": "T News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HTNEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Taaza TV (576p)",
-      "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Taaza TV (576p)",
@@ -867,6 +867,11 @@
     {
       "name": "Vasanth TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/VasanthTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "VCV (720p) [Not 24/7]",
+      "url": "https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
