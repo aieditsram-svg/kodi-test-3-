@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-05 23:22 UTC",
-  "fingerprint": "002260507c818eb344363e04704cda0d",
-  "total": 1840,
+  "updated_at": "2026-12-06 04:03 UTC",
+  "fingerprint": "14aa29637daed807069363f60398e2d3",
+  "total": 1851,
   "working": 1662,
-  "in_grace_period": 22,
-  "dead": 178,
+  "in_grace_period": 27,
+  "dead": 189,
   "hd_channels": 656,
   "languages": {
     "Assamese": {
@@ -14,11 +14,11 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 89,
+      "working": 88,
       "hd": 43
     },
     "Bhojpuri": {
-      "total": 33,
+      "total": 34,
       "working": 31,
       "hd": 12
     },
@@ -38,9 +38,9 @@
       "hd": 19
     },
     "Hindi": {
-      "total": 712,
-      "working": 632,
-      "hd": 233
+      "total": 720,
+      "working": 639,
+      "hd": 235
     },
     "Kannada": {
       "total": 69,
@@ -54,12 +54,12 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 130,
-      "hd": 55
+      "working": 128,
+      "hd": 54
     },
     "Marathi": {
       "total": 45,
-      "working": 43,
+      "working": 42,
       "hd": 18
     },
     "Nepali": {
@@ -75,12 +75,12 @@
     "Other": {
       "total": 31,
       "working": 24,
-      "hd": 15
+      "hd": 14
     },
     "Punjabi": {
       "total": 161,
-      "working": 149,
-      "hd": 53
+      "working": 147,
+      "hd": 52
     },
     "Santali": {
       "total": 2,
@@ -88,14 +88,14 @@
       "hd": 1
     },
     "Tamil": {
-      "total": 162,
+      "total": 163,
       "working": 145,
       "hd": 69
     },
     "Telugu": {
-      "total": 181,
-      "working": 167,
-      "hd": 62
+      "total": 182,
+      "working": 166,
+      "hd": 63
     },
     "Urdu": {
       "total": 21,
@@ -200,11 +200,6 @@
       "reason": "RemoteDisconnected"
     },
     {
-      "name": "B4U Music (1080p)",
-      "url": "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "B4U Music (576p)",
       "url": "http://66.102.126.10:8000/play/a01e/index.m3u8",
       "reason": "URLError"
@@ -245,8 +240,18 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "BVG (576p)",
+      "url": "https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
       "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Chhaya Chitram Telugu (360p)",
+      "url": "https://samitaorigin.tangotv.in/CHHAYACHITRAMTELUGU/SAMITAORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -560,6 +565,11 @@
       "reason": "RemoteDisconnected"
     },
     {
+      "name": "Manoranjan Prime (576p)",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVMANORANJANPRIME/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Manoranjan TV (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/889274687?profile=pass",
       "reason": "RemoteDisconnected"
@@ -607,6 +617,16 @@
     {
       "name": "MNTV (1080p)",
       "url": "https://mntv.livebox.co.in/mntvhls/live.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Movie Punjab (720p)",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3MOVIEPUNJAB/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Movie Punjab (720p)",
+      "url": "https://samitaorigin.tangotv.in/MOVIEPUNJAB/SAMITAORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -795,6 +815,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Shalom (576p)",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3SHALOMTVINDIA/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "Shekinah TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHEKINAHTV/index.m3u8",
       "reason": "HTTP 403"
@@ -835,6 +860,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Sonar Bangla (360p)",
+      "url": "https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Soneri Cinema (360p)",
+      "url": "https://samitaorigin.tangotv.in/SONERICINEMA/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Sony Aath (576p)",
       "url": "http://103.165.93.31:8095/sonyAath/index.m3u8",
       "reason": "URLError"
@@ -848,6 +883,11 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
@@ -925,6 +965,11 @@
       "reason": "RemoteDisconnected"
     },
     {
+      "name": "TV9 Telugu (576p)",
+      "url": "https://streams.tangotv.in/TV9TELUGU/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Valam TV Dayro (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HVALAMDAIRO/index.m3u8",
       "reason": "HTTP 403"
@@ -983,6 +1028,16 @@
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "NDTV India (576p)",
+      "url": "http://58.147.140.106:8000/play/a0fn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "ME24 Tamil (720p)",
+      "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
