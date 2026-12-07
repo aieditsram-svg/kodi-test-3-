@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06 21:17 UTC",
-  "fingerprint": "7541a9cee221702b4668b1a494eccc1d",
-  "total": 1851,
-  "working": 1666,
-  "in_grace_period": 14,
-  "dead": 185,
+  "updated_at": "2026-12-07 02:38 UTC",
+  "fingerprint": "c0d77da5ed876b9eb7e2d3e41c3348eb",
+  "total": 1850,
+  "working": 1669,
+  "in_grace_period": 17,
+  "dead": 181,
   "hd_channels": 663,
   "languages": {
     "Assamese": {
@@ -38,9 +38,9 @@
       "hd": 19
     },
     "Hindi": {
-      "total": 720,
-      "working": 636,
-      "hd": 235
+      "total": 719,
+      "working": 638,
+      "hd": 236
     },
     "Kannada": {
       "total": 69,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 129,
-      "hd": 54
+      "working": 130,
+      "hd": 53
     },
     "Marathi": {
       "total": 45,
@@ -133,11 +133,6 @@
       "name": "ABP News (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/326226352?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -452,7 +447,7 @@
     {
       "name": "Harvest USA (576p)",
       "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "Hebron TV (1080p)",
@@ -707,7 +702,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
+      "reason": "HTTP 403"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -825,16 +820,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Shree Hazur Sahibji (720p)",
       "url": "https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8",
       "reason": "HTTP 404"
@@ -868,11 +853,6 @@
       "name": "Sony Aath (576p)",
       "url": "http://103.165.93.31:8095/sonyAath/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sony Sports Ten 3 Hindi (1080p)",
-      "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Spondon (1080p)",
