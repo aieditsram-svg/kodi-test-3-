@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-10 11:08 UTC",
-  "fingerprint": "36142ed2ea4d0e5abfc427c338530335",
+  "updated_at": "2026-12-11 04:21 UTC",
+  "fingerprint": "ae056016ef7eb056d0f707b57e415c7f",
   "total": 1846,
   "working": 1673,
-  "in_grace_period": 33,
+  "in_grace_period": 22,
   "dead": 173,
-  "hd_channels": 662,
+  "hd_channels": 665,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,13 +14,13 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 87,
-      "hd": 43
+      "working": 88,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 34,
       "working": 31,
-      "hd": 10
+      "hd": 11
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -29,7 +29,7 @@
     },
     "English": {
       "total": 140,
-      "working": 128,
+      "working": 127,
       "hd": 53
     },
     "Gujarati": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 715,
-      "working": 644,
+      "working": 643,
       "hd": 236
     },
     "Kannada": {
@@ -90,12 +90,12 @@
     "Tamil": {
       "total": 163,
       "working": 146,
-      "hd": 68
+      "hd": 70
     },
     "Telugu": {
       "total": 182,
       "working": 168,
-      "hd": 64
+      "hd": 63
     },
     "Urdu": {
       "total": 21,
@@ -207,7 +207,7 @@
     {
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
-      "reason": "HTTP 503"
+      "reason": "HTTP 404"
     },
     {
       "name": "Bharat Samachar (576p)",
@@ -445,6 +445,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "HSTV (720p)",
+      "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -513,11 +518,6 @@
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Khushboo Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Kolkata TV (576p)",
