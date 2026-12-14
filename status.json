@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-13 16:36 UTC",
-  "fingerprint": "651df8ab4d90c5e9f27ce5be126d8639",
+  "updated_at": "2026-12-14 06:44 UTC",
+  "fingerprint": "64dae0436d0f958efa8fa0eb4d9b4d85",
   "total": 1832,
-  "working": 1666,
-  "in_grace_period": 13,
-  "dead": 166,
-  "hd_channels": 664,
+  "working": 1668,
+  "in_grace_period": 35,
+  "dead": 164,
+  "hd_channels": 663,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -40,17 +40,17 @@
     "Hindi": {
       "total": 711,
       "working": 641,
-      "hd": 237
+      "hd": 236
     },
     "Kannada": {
       "total": 68,
       "working": 63,
-      "hd": 26
+      "hd": 27
     },
     "Konkani": {
       "total": 3,
-      "working": 2,
-      "hd": 1
+      "working": 3,
+      "hd": 2
     },
     "Malayalam": {
       "total": 145,
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 144,
-      "hd": 69
+      "working": 145,
+      "hd": 67
     },
     "Telugu": {
       "total": 179,
@@ -155,11 +155,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Angel TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Asianet Middle East (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HASIANETMIDDLEEAST/index.m3u8",
       "reason": "HTTP 403"
@@ -195,24 +190,19 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Bansal News (720p)",
-      "url": "https://8yzmq2gbdvax-hls-live.wmncdn.net/bansalnewstv1/live1.stream/playlist.m3u8",
-      "reason": "HTTP 401"
-    },
-    {
       "name": "Bhagyam TV (576p) [Not 24/7]",
       "url": "https://bhagyam.iptv.pics/bhagyam/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Bhakti Play (1080p)",
-      "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Bharat Samachar (576p)",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -263,6 +253,11 @@
       "name": "Dangal TV (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/359795895?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "Dangal TV (576p)",
+      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Girnar (576p)",
@@ -683,11 +678,6 @@
       "name": "Raj News Kannada (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRAJNEWSKANDA/index.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "RDX Goa (720p) [Geo-blocked]",
-      "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
-      "reason": "HTTP 401"
     },
     {
       "name": "Republic Business (576p) [Geo-blocked]",
