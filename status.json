@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-14 06:44 UTC",
-  "fingerprint": "64dae0436d0f958efa8fa0eb4d9b4d85",
+  "updated_at": "2026-12-15 02:47 UTC",
+  "fingerprint": "3952600e3c5a8c69c78c5e993fcd3254",
   "total": 1832,
-  "working": 1668,
-  "in_grace_period": 35,
-  "dead": 164,
-  "hd_channels": 663,
+  "working": 1669,
+  "in_grace_period": 33,
+  "dead": 163,
+  "hd_channels": 664,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,12 +15,12 @@
     "Bengali": {
       "total": 98,
       "working": 87,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
       "working": 31,
-      "hd": 11
+      "hd": 12
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -39,13 +39,13 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 641,
-      "hd": 236
+      "working": 642,
+      "hd": 237
     },
     "Kannada": {
       "total": 68,
       "working": 63,
-      "hd": 27
+      "hd": 26
     },
     "Konkani": {
       "total": 3,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 131,
-      "hd": 54
+      "working": 130,
+      "hd": 53
     },
     "Marathi": {
       "total": 44,
@@ -89,13 +89,13 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 145,
-      "hd": 67
+      "working": 146,
+      "hd": 70
     },
     "Telugu": {
       "total": 179,
       "working": 162,
-      "hd": 62
+      "hd": 61
     },
     "Urdu": {
       "total": 21,
@@ -173,11 +173,6 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "B4U Music (576p)",
@@ -505,6 +500,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Kerala Today TV (1080p)",
+      "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
@@ -578,11 +578,6 @@
       "name": "MH One Movies (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "MNTV (1080p)",
-      "url": "https://mntv.livebox.co.in/mntvhls/live.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "MTV International (576p)",
