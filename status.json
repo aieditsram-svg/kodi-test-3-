@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 07:05 UTC",
-  "fingerprint": "2940f7716a91199d0dc8cdd91655e52a",
+  "updated_at": "2026-12-17 14:12 UTC",
+  "fingerprint": "3a2500dc8794a7a403891a50a9c64c13",
   "total": 1832,
-  "working": 1629,
-  "in_grace_period": 13,
-  "dead": 203,
-  "hd_channels": 647,
+  "working": 1628,
+  "in_grace_period": 12,
+  "dead": 204,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 86,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 123,
-      "hd": 50
+      "working": 122,
+      "hd": 49
     },
     "Marathi": {
       "total": 44,
       "working": 40,
-      "hd": 17
+      "hd": 18
     },
     "Nepali": {
       "total": 6,
@@ -738,6 +738,11 @@
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Powran Media (720p) [Not 24/7]",
+      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
