@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 01:03 UTC",
-  "fingerprint": "ded515a0ae4e53151a9dd43a08e89418",
+  "updated_at": "2026-12-17 07:05 UTC",
+  "fingerprint": "2940f7716a91199d0dc8cdd91655e52a",
   "total": 1832,
-  "working": 1630,
-  "in_grace_period": 23,
-  "dead": 202,
-  "hd_channels": 645,
+  "working": 1629,
+  "in_grace_period": 13,
+  "dead": 203,
+  "hd_channels": 647,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 86,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
@@ -29,7 +29,7 @@
     },
     "English": {
       "total": 140,
-      "working": 128,
+      "working": 127,
       "hd": 55
     },
     "Gujarati": {
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 711,
       "working": 635,
-      "hd": 233
+      "hd": 234
     },
     "Kannada": {
       "total": 68,
@@ -107,7 +107,7 @@
     {
       "name": "6 TV Telugu (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "7S Music (360p)",
@@ -452,7 +452,7 @@
     {
       "name": "HMTV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/HMTV/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "HNN 24x7 (576p)",
@@ -623,6 +623,11 @@
       "name": "MH One Movies (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Mirror Now (720p)",
+      "url": "https://pubads.g.doubleclick.net/ssai/event/DXkHhH2QSnma-HnE3QJqlA/master.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Mojo TV (576p)",
