@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 22:42 UTC",
-  "fingerprint": "d1f06ef365321672ed1602af26f13f89",
+  "updated_at": "2026-12-18 01:46 UTC",
+  "fingerprint": "a304f3d072a7583953739ad92ac5ad8f",
   "total": 1832,
-  "working": 1626,
-  "in_grace_period": 82,
-  "dead": 206,
-  "hd_channels": 637,
+  "working": 1624,
+  "in_grace_period": 12,
+  "dead": 208,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -19,7 +19,7 @@
     },
     "Bhojpuri": {
       "total": 33,
-      "working": 32,
+      "working": 31,
       "hd": 12
     },
     "Chhattisgarhi": {
@@ -30,7 +30,7 @@
     "English": {
       "total": 140,
       "working": 127,
-      "hd": 54
+      "hd": 55
     },
     "Gujarati": {
       "total": 47,
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 711,
       "working": 636,
-      "hd": 232
+      "hd": 234
     },
     "Kannada": {
       "total": 68,
@@ -55,7 +55,7 @@
     "Malayalam": {
       "total": 145,
       "working": 120,
-      "hd": 46
+      "hd": 47
     },
     "Marathi": {
       "total": 44,
@@ -89,13 +89,13 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 137,
+      "working": 136,
       "hd": 64
     },
     "Telugu": {
       "total": 179,
       "working": 157,
-      "hd": 58
+      "hd": 60
     },
     "Urdu": {
       "total": 21,
@@ -107,7 +107,7 @@
     {
       "name": "6 TV Telugu (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
-      "reason": "URLError"
+      "reason": "TimeoutError"
     },
     {
       "name": "7S Music (360p)",
@@ -142,7 +142,7 @@
     {
       "name": "ABN Andhra Jyoti (720p)",
       "url": "https://mumbai-edge.smartplaytv.in/ABNAJ/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "ABP Asmita (576p)",
@@ -172,7 +172,7 @@
     {
       "name": "Angel TV (720p)",
       "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Middle East (576p)",
@@ -188,6 +188,11 @@
       "name": "Ayush TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlAYUSHTV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "B4U Bhojpuri (1080p)",
+      "url": "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
@@ -317,32 +322,32 @@
     {
       "name": "ETV Cinema HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVCINEMA/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "ETV Life (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVLIFE/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "ETV Music (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVABHIRUCHI/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "ETV Plus HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVPLUS/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "ETV Telangana (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVTG/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "ETV Telugu HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVHD/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Fakt Marathi (576p)",
@@ -382,7 +387,7 @@
     {
       "name": "Food Food (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/FoodFood/index.m3u8",
-      "reason": "URLError"
+      "reason": "TimeoutError"
     },
     {
       "name": "Food Food (576p)",
@@ -452,7 +457,7 @@
     {
       "name": "HMTV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/HMTV/index.m3u8",
-      "reason": "URLError"
+      "reason": "TimeoutError"
     },
     {
       "name": "HNN 24x7 (576p)",
@@ -482,7 +487,7 @@
     {
       "name": "INews (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/INews/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "INews (576p)",
@@ -527,7 +532,7 @@
     {
       "name": "Kanak News (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/kanaknews/index.m3u8",
-      "reason": "URLError"
+      "reason": "TimeoutError"
     },
     {
       "name": "Kappa TV (576p)",
@@ -612,7 +617,7 @@
     {
       "name": "MBC TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/MBCTV/index.m3u8",
-      "reason": "URLError"
+      "reason": "TimeoutError"
     },
     {
       "name": "Mercy TV (576p)",
@@ -777,7 +782,7 @@
     {
       "name": "Public Music (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/publicmusickannada/index.m3u8",
-      "reason": "URLError"
+      "reason": "TimeoutError"
     },
     {
       "name": "Punjabi TV (576p)",
@@ -877,7 +882,7 @@
     {
       "name": "Sansad TV 1 HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/Sansad1/index.m3u8",
-      "reason": "URLError"
+      "reason": "TimeoutError"
     },
     {
       "name": "Sarv Dharam Sangam (720p)",
@@ -965,6 +970,11 @@
       "reason": "URLError"
     },
     {
+      "name": "SVBC 2 (1080p)",
+      "url": "https://player.mslivestream.net/tamil/ac206e74d75b285755ee4924df87d951.sdp/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "SVBC 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSVBC2TAMIL/index.m3u8",
       "reason": "HTTP 403"
@@ -992,7 +1002,7 @@
     {
       "name": "Tarang TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/tarang/index.m3u8",
-      "reason": "URLError"
+      "reason": "TimeoutError"
     },
     {
       "name": "Thanima (1080p)",
@@ -1047,7 +1057,7 @@
     {
       "name": "Vasanth TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/VasanthTV/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "VCV (720p) [Not 24/7]",
