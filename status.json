@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18 07:16 UTC",
-  "fingerprint": "0d123359c220239d8b237ce637550201",
+  "updated_at": "2026-12-18 13:57 UTC",
+  "fingerprint": "5a8175963e126831fca1384c0f3b7fd1",
   "total": 1832,
-  "working": 1627,
-  "in_grace_period": 11,
-  "dead": 205,
-  "hd_channels": 644,
+  "working": 1628,
+  "in_grace_period": 14,
+  "dead": 204,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 98,
-      "working": 86,
+      "working": 85,
       "hd": 43
     },
     "Bhojpuri": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 638,
+      "working": 637,
       "hd": 234
     },
     "Kannada": {
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 149,
+      "working": 150,
       "hd": 54
     },
     "Santali": {
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 136,
-      "hd": 64
+      "working": 138,
+      "hd": 66
     },
     "Telugu": {
       "total": 179,
@@ -235,6 +235,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Bharat Samachar (576p)",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -372,7 +377,7 @@
     {
       "name": "FashionTV (576p)",
       "url": "https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Fast1 (576p)",
@@ -553,11 +558,6 @@
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "M Nadu TV (576p)",
-      "url": "https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "Madha TV (576p)",
@@ -870,6 +870,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Sangeet Marathi (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8",
       "reason": "HTTP 403"
@@ -955,11 +960,6 @@
       "reason": "URLError"
     },
     {
-      "name": "SVBC 2 (1080p)",
-      "url": "https://player.mslivestream.net/tamil/ac206e74d75b285755ee4924df87d951.sdp/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "SVBC 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSVBC2TAMIL/index.m3u8",
       "reason": "HTTP 403"
@@ -982,11 +982,6 @@
     {
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Tabbar Hits (576p)",
-      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
