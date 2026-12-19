@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19 12:45 UTC",
-  "fingerprint": "ad453180580adc013a09ee05eec2aa48",
+  "updated_at": "2026-12-19 17:19 UTC",
+  "fingerprint": "84f7446f85a00ae69fe48a48fb7df916",
   "total": 1833,
-  "working": 1626,
-  "in_grace_period": 19,
-  "dead": 207,
-  "hd_channels": 645,
+  "working": 1628,
+  "in_grace_period": 15,
+  "dead": 205,
+  "hd_channels": 647,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 98,
-      "working": 86,
+      "working": 85,
       "hd": 44
     },
     "Bhojpuri": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 633,
+      "working": 634,
       "hd": 231
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 122,
-      "hd": 49
+      "working": 124,
+      "hd": 51
     },
     "Marathi": {
       "total": 44,
@@ -550,11 +550,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Kerala Today TV (1080p)",
-      "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
@@ -680,11 +675,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "News 1 India (576p)",
-      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -753,11 +743,6 @@
       "name": "Peppers TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Powervision TV (576p)",
@@ -953,6 +938,11 @@
       "name": "Soham TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSOHAMTV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Sony Aath (1080p)",
+      "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sony Aath (576p)",
