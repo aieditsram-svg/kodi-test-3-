@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19 01:26 UTC",
-  "fingerprint": "866a6ce5f2ac7bd082b359cacaef9c21",
+  "updated_at": "2026-12-19 06:39 UTC",
+  "fingerprint": "ae1b9e2d23c834413da6b0e7ec1a68d9",
   "total": 1833,
-  "working": 1629,
-  "in_grace_period": 13,
-  "dead": 204,
-  "hd_channels": 646,
+  "working": 1630,
+  "in_grace_period": 20,
+  "dead": 203,
+  "hd_channels": 648,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 86,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
@@ -94,8 +94,8 @@
     },
     "Telugu": {
       "total": 179,
-      "working": 156,
-      "hd": 59
+      "working": 157,
+      "hd": 60
     },
     "Urdu": {
       "total": 21,
@@ -168,11 +168,6 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Anjali TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Middle East (576p)",
