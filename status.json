@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-18 22:23 UTC",
-  "fingerprint": "b3daca7e34387adeef6e563af6665fd5",
-  "total": 1832,
-  "working": 1627,
-  "in_grace_period": 9,
-  "dead": 205,
-  "hd_channels": 645,
+  "updated_at": "2026-12-19 01:26 UTC",
+  "fingerprint": "866a6ce5f2ac7bd082b359cacaef9c21",
+  "total": 1833,
+  "working": 1629,
+  "in_grace_period": 13,
+  "dead": 204,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
       "working": 43,
-      "hd": 13
+      "hd": 14
     },
     "Bengali": {
       "total": 98,
@@ -28,9 +28,9 @@
       "hd": 1
     },
     "English": {
-      "total": 140,
-      "working": 127,
-      "hd": 55
+      "total": 141,
+      "working": 128,
+      "hd": 56
     },
     "Gujarati": {
       "total": 47,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 634,
+      "working": 635,
       "hd": 232
     },
     "Kannada": {
@@ -89,13 +89,13 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 138,
+      "working": 139,
       "hd": 66
     },
     "Telugu": {
       "total": 179,
-      "working": 157,
-      "hd": 60
+      "working": 156,
+      "hd": 59
     },
     "Urdu": {
       "total": 21,
@@ -170,8 +170,8 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Angel TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
+      "name": "Anjali TV (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -587,7 +587,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -668,11 +668,6 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Network 10 (576p)",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "News 1 India (576p)",
