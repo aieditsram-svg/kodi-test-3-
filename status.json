@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19 06:39 UTC",
-  "fingerprint": "ae1b9e2d23c834413da6b0e7ec1a68d9",
+  "updated_at": "2026-12-19 12:45 UTC",
+  "fingerprint": "ad453180580adc013a09ee05eec2aa48",
   "total": 1833,
-  "working": 1630,
-  "in_grace_period": 20,
-  "dead": 203,
-  "hd_channels": 648,
+  "working": 1626,
+  "in_grace_period": 19,
+  "dead": 207,
+  "hd_channels": 645,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 635,
-      "hd": 232
+      "working": 633,
+      "hd": 231
     },
     "Kannada": {
       "total": 68,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 123,
-      "hd": 50
+      "working": 122,
+      "hd": 49
     },
     "Marathi": {
       "total": 44,
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 150,
-      "hd": 55
+      "working": 149,
+      "hd": 54
     },
     "Santali": {
       "total": 2,
@@ -273,6 +273,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Dangal 2 (576p)",
+      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -487,7 +492,7 @@
     {
       "name": "INews (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/INews/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "INews (576p)",
@@ -553,6 +558,11 @@
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Knock Bhakti (1080p)",
+      "url": "https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Kolkata TV (576p)",
@@ -667,6 +677,11 @@
     {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -948,6 +963,11 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
