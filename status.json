@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19 17:19 UTC",
-  "fingerprint": "84f7446f85a00ae69fe48a48fb7df916",
+  "updated_at": "2026-12-19 20:20 UTC",
+  "fingerprint": "cbdd2f0b2b3ab2c3b8dcc4151d470ebc",
   "total": 1833,
-  "working": 1628,
+  "working": 1625,
   "in_grace_period": 15,
-  "dead": 205,
+  "dead": 208,
   "hd_channels": 647,
   "languages": {
     "Assamese": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 634,
+      "working": 632,
       "hd": 231
     },
     "Kannada": {
@@ -55,7 +55,7 @@
     "Malayalam": {
       "total": 145,
       "working": 124,
-      "hd": 51
+      "hd": 52
     },
     "Marathi": {
       "total": 44,
@@ -74,8 +74,8 @@
     },
     "Other": {
       "total": 29,
-      "working": 23,
-      "hd": 14
+      "working": 22,
+      "hd": 13
     },
     "Punjabi": {
       "total": 160,
@@ -193,6 +193,16 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "B4U Movies (576p)",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "B4U Movies (576p)",
+      "url": "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "B4U Music (576p)",
@@ -525,6 +535,11 @@
       "reason": "URLError"
     },
     {
+      "name": "K7 Keralam Channel (1080p)",
+      "url": "https://live.skystream.in/live/keralam2742/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "K News India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlKNEWSINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -587,7 +602,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -955,11 +970,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
@@ -1052,6 +1062,11 @@
     {
       "name": "VCV (720p) [Not 24/7]",
       "url": "https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Vision (576p)",
+      "url": "http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
