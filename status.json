@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 07:11 UTC",
-  "fingerprint": "72e7f531a6eef6e28f10e5873bde19e0",
+  "updated_at": "2026-12-20 13:16 UTC",
+  "fingerprint": "020a401fd97142f27524a378c8bc85ae",
   "total": 1834,
   "working": 1625,
-  "in_grace_period": 17,
+  "in_grace_period": 20,
   "dead": 209,
   "hd_channels": 645,
   "languages": {
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 86,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 142,
-      "working": 129,
-      "hd": 56
+      "working": 128,
+      "hd": 55
     },
     "Gujarati": {
       "total": 47,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 712,
-      "working": 633,
+      "working": 632,
       "hd": 231
     },
     "Kannada": {
@@ -54,7 +54,7 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 122,
+      "working": 123,
       "hd": 50
     },
     "Marathi": {
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 148,
+      "working": 149,
       "hd": 54
     },
     "Santali": {
@@ -245,11 +245,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -267,11 +262,6 @@
     {
       "name": "CCV (480p)",
       "url": "https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Chardikla Time TV (1080p)",
-      "url": "https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -695,6 +685,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -1070,11 +1065,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Vision (576p)",
-      "url": "http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Vissa TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8",
       "reason": "HTTP 403"
@@ -1135,9 +1125,19 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "NDTV India (576p)",
+      "url": "http://58.147.140.106:8000/play/a0fn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "ME24 Tamil (720p)",
       "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Disney International HD (1080p)",
+      "url": "http://58.147.140.106:8000/play/a0bi/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
