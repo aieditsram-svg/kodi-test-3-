@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21 20:00 UTC",
-  "fingerprint": "4531106f53fbd3ebf63eb6dfe4fcd81a",
+  "updated_at": "2026-12-22 01:59 UTC",
+  "fingerprint": "4dcad3fda9c737eac2e237fcb7ce1b0a",
   "total": 1834,
-  "working": 1617,
-  "in_grace_period": 32,
-  "dead": 217,
-  "hd_channels": 647,
+  "working": 1603,
+  "in_grace_period": 15,
+  "dead": 231,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 98,
-      "working": 84,
+      "working": 82,
       "hd": 43
     },
     "Bhojpuri": {
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 143,
-      "working": 129,
-      "hd": 56
+      "working": 130,
+      "hd": 57
     },
     "Gujarati": {
       "total": 47,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 625,
-      "hd": 233
+      "working": 618,
+      "hd": 232
     },
     "Kannada": {
       "total": 68,
@@ -54,12 +54,12 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 124,
-      "hd": 51
+      "working": 123,
+      "hd": 50
     },
     "Marathi": {
       "total": 44,
-      "working": 40,
+      "working": 39,
       "hd": 17
     },
     "Nepali": {
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 149,
+      "working": 147,
       "hd": 54
     },
     "Santali": {
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 139,
-      "hd": 66
+      "working": 138,
+      "hd": 65
     },
     "Telugu": {
       "total": 180,
@@ -120,14 +120,39 @@
       "reason": "URLError"
     },
     {
+      "name": "9X Jalwa (1080p)",
+      "url": "https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "9X Jalwa (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H9XJALWA/index.m3u8",
       "reason": "HTTP 403"
     },
     {
+      "name": "9X Jhakaas (1080p)",
+      "url": "https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "9X Jhakaas (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H9XJHAKAAS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "9X Tashan (1080p)",
+      "url": "https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "9X Tashan (576p)",
+      "url": "https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "9XM (1080p)",
+      "url": "https://wiselp.wiseplayout.com/9XM/master.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "24 News (576p)",
@@ -158,6 +183,11 @@
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "All Time Movies (576p)",
+      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Amrita TV (576p)",
@@ -420,6 +450,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Goldmines (576p)",
+      "url": "https://tvsen6.aynaott.com/hKrngve2/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Goldmines 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINES2/index.m3u8",
       "reason": "HTTP 403"
@@ -438,6 +473,11 @@
       "name": "Goldmines Bollywood",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/tracks-v2a1/mono.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Goldmines Movies (576p)",
+      "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Good News Today (720p)",
@@ -540,6 +580,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Joy TV (1080p)",
+      "url": "https://ktismaservers.in:3412/live/joytvlive.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Joy TV (576p)",
       "url": "https://joy.inet.moe/live/joytv/index.m3u8",
       "reason": "URLError"
@@ -588,6 +633,11 @@
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Kolkata TV (576p)",
+      "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Madha TV (576p)",
@@ -707,6 +757,11 @@
     {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -915,6 +970,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Sangeet Marathi (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8",
       "reason": "HTTP 403"
@@ -948,6 +1008,16 @@
       "name": "Shemaroo Marathi Bana (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSHEMAROOMARATHIBANA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
@@ -1003,6 +1073,11 @@
       "name": "Steelbird Music (720p) [Not 24/7]",
       "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
@@ -1073,6 +1148,11 @@
       "name": "Times Now Navbharat (1080p) [Geo-blocked]",
       "url": "https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/navbharat/navbharat_master.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "TNP News (1080p)",
+      "url": "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
@@ -1168,16 +1248,6 @@
       "name": "ME24 Tamil (720p)",
       "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
       "reason": "TimeoutError"
-    },
-    {
-      "name": "Discovery Science (576p)",
-      "url": "http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "NDTV India (720p)",
-      "url": "http://edge01.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
