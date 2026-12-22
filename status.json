@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22 01:59 UTC",
-  "fingerprint": "4dcad3fda9c737eac2e237fcb7ce1b0a",
+  "updated_at": "2026-12-22 08:33 UTC",
+  "fingerprint": "6ac7edfd372c010b9b67a5457b778e8b",
   "total": 1834,
   "working": 1603,
-  "in_grace_period": 15,
+  "in_grace_period": 9,
   "dead": 231,
-  "hd_channels": 644,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -30,7 +30,7 @@
     "English": {
       "total": 143,
       "working": 130,
-      "hd": 57
+      "hd": 56
     },
     "Gujarati": {
       "total": 47,
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 713,
       "working": 618,
-      "hd": 232
+      "hd": 233
     },
     "Kannada": {
       "total": 68,
@@ -54,7 +54,7 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 123,
+      "working": 122,
       "hd": 50
     },
     "Marathi": {
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 138,
-      "hd": 65
+      "working": 139,
+      "hd": 66
     },
     "Telugu": {
       "total": 180,
@@ -178,6 +178,11 @@
       "name": "ABP Asmita (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlABPASMITA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "AJ Net News (576p)",
+      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -580,11 +585,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Joy TV (1080p)",
-      "url": "https://ktismaservers.in:3412/live/joytvlive.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Joy TV (576p)",
       "url": "https://joy.inet.moe/live/joytv/index.m3u8",
       "reason": "URLError"
@@ -837,7 +837,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 503"
     },
     {
       "name": "Powervision TV (576p)",
