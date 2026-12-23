@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23 01:30 UTC",
-  "fingerprint": "e4128841f061aa162aee7296986bd274",
+  "updated_at": "2026-12-23 07:43 UTC",
+  "fingerprint": "c77cde4c98d5eb64332679944d9b2819",
   "total": 1833,
-  "working": 1612,
-  "in_grace_period": 20,
-  "dead": 221,
-  "hd_channels": 642,
+  "working": 1615,
+  "in_grace_period": 14,
+  "dead": 218,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 98,
-      "working": 85,
-      "hd": 42
+      "working": 84,
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 629,
-      "hd": 231
+      "working": 632,
+      "hd": 233
     },
     "Kannada": {
       "total": 68,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 119,
-      "hd": 49
+      "working": 120,
+      "hd": 50
     },
     "Marathi": {
       "total": 44,
@@ -74,8 +74,8 @@
     },
     "Other": {
       "total": 26,
-      "working": 20,
-      "hd": 12
+      "working": 19,
+      "hd": 11
     },
     "Punjabi": {
       "total": 160,
@@ -94,8 +94,8 @@
     },
     "Telugu": {
       "total": 180,
-      "working": 157,
-      "hd": 61
+      "working": 158,
+      "hd": 60
     },
     "Urdu": {
       "total": 21,
@@ -113,11 +113,6 @@
       "name": "7S Music (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H7SMUSIC/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "7X Music (360p)",
-      "url": "https://cdn2.in/7xPunjabihls/live.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "9X Jalwa (1080p)",
@@ -303,6 +298,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Dangal 2 (576p)",
+      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -612,7 +612,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -653,11 +653,6 @@
       "name": "Mercy TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMERCYTV/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Metro TV (1080p)",
-      "url": "https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "MH One Movies (576p)",
@@ -708,6 +703,11 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "News 1 India (576p)",
@@ -915,6 +915,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Sangeet Marathi (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8",
       "reason": "HTTP 403"
@@ -953,16 +958,6 @@
       "name": "Shemaroo Marathi Bana (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSHEMAROOMARATHIBANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://mumt06.tangotv.in/qYyB8fXVSHEMAROOTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://streams.tangotv.in/SHEMAROOTV/ORIGIN/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
@@ -1018,16 +1013,6 @@
       "name": "SRK TV (1080p)",
       "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "Steelbird Music (720p) [Not 24/7]",
-      "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
@@ -1098,11 +1083,6 @@
       "name": "TNP News (1080p)",
       "url": "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8",
       "reason": "TimeoutError"
-    },
-    {
-      "name": "TNP News (1080p)",
-      "url": "https://stream.ottlive.co.in/tnpnews/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
@@ -1193,6 +1173,11 @@
       "name": "Zee Uttar Pradesh/Uttarakhand (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlZEEUPUK/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Citi Channel Online (720p)",
+      "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "ME24 Tamil (720p)",
