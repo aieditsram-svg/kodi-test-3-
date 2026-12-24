@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24 14:27 UTC",
-  "fingerprint": "2951c2c7dab9bcbb093b6a14dab1bad4",
+  "updated_at": "2026-12-24 20:07 UTC",
+  "fingerprint": "4cd4a4eb548eeb05b5f5ee0f402fdfe1",
   "total": 1835,
-  "working": 1619,
-  "in_grace_period": 14,
-  "dead": 216,
+  "working": 1621,
+  "in_grace_period": 12,
+  "dead": 214,
   "hd_channels": 644,
   "languages": {
     "Assamese": {
@@ -30,7 +30,7 @@
     "English": {
       "total": 145,
       "working": 131,
-      "hd": 57
+      "hd": 58
     },
     "Gujarati": {
       "total": 47,
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 715,
       "working": 634,
-      "hd": 233
+      "hd": 232
     },
     "Kannada": {
       "total": 70,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 122,
-      "hd": 50
+      "working": 123,
+      "hd": 51
     },
     "Marathi": {
       "total": 45,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 147,
+      "working": 148,
       "hd": 54
     },
     "Santali": {
@@ -295,11 +295,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Dangal TV (576p)",
-      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "DD Arun Prabha (576p)",
       "url": "https://fta.ektv.in/live/203/master.m3u8",
       "reason": "HTTP 404"
@@ -488,6 +483,11 @@
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Ind 24 (720p)",
+      "url": "https://livestream.jswk.online/ind24/live/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "India News (576p)",
@@ -770,11 +770,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
-    },
-    {
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
@@ -1037,11 +1032,6 @@
     {
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Tabbar Hits (576p)",
-      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
