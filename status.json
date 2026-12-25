@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25 05:49 UTC",
-  "fingerprint": "357661e3de2adff6adfa6c28c987f256",
-  "total": 1835,
-  "working": 1617,
+  "updated_at": "2026-12-25 12:41 UTC",
+  "fingerprint": "5486def9b6b3b173e92fb1ae00155c3d",
+  "total": 1837,
+  "working": 1619,
   "in_grace_period": 15,
   "dead": 218,
-  "hd_channels": 642,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 86,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -28,9 +28,9 @@
       "hd": 1
     },
     "English": {
-      "total": 145,
-      "working": 130,
-      "hd": 58
+      "total": 147,
+      "working": 132,
+      "hd": 59
     },
     "Gujarati": {
       "total": 47,
@@ -38,9 +38,9 @@
       "hd": 17
     },
     "Hindi": {
-      "total": 715,
-      "working": 634,
-      "hd": 232
+      "total": 717,
+      "working": 636,
+      "hd": 233
     },
     "Kannada": {
       "total": 70,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 160,
       "working": 148,
-      "hd": 54
+      "hd": 53
     },
     "Santali": {
       "total": 2,
@@ -177,7 +177,7 @@
     {
       "name": "AJ Net News (576p)",
       "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -258,6 +258,11 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Bharat Samachar (576p)",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -570,11 +575,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Kannur Vision (1080p)",
-      "url": "https://stream.logichost.in/kannurvision/live/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "Kappa TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKAPPATV/index.m3u8",
       "reason": "HTTP 403"
@@ -783,6 +783,11 @@
       "name": "Peppers TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Periyar Vision (1080p)",
+      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Powervision TV (576p)",
@@ -1003,11 +1008,6 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "SRK TV (1080p)",
-      "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Steelbird Music (720p) [Not 24/7]",
