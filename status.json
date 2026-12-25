@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24 20:07 UTC",
-  "fingerprint": "4cd4a4eb548eeb05b5f5ee0f402fdfe1",
+  "updated_at": "2026-12-25 00:07 UTC",
+  "fingerprint": "af3948d083f7f0bfd266f63c3a7d3e4c",
   "total": 1835,
-  "working": 1621,
+  "working": 1620,
   "in_grace_period": 12,
-  "dead": 214,
-  "hd_channels": 644,
+  "dead": 215,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 87,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 32,
@@ -29,7 +29,7 @@
     },
     "English": {
       "total": 145,
-      "working": 131,
+      "working": 130,
       "hd": 58
     },
     "Gujarati": {
@@ -99,7 +99,7 @@
     },
     "Urdu": {
       "total": 21,
-      "working": 19,
+      "working": 18,
       "hd": 6
     }
   },
@@ -158,6 +158,11 @@
       "name": "Aakaash Aath (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Aastha (576p)",
+      "url": "https://fta.ektv.in/live/338/master.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "ABN Andhra Jyoti (720p)",
@@ -612,11 +617,6 @@
     {
       "name": "Manoranjan TV (576p)",
       "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Manoranjan TV (576p)",
-      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1107,6 +1107,11 @@
     {
       "name": "Vistaar News (576p)",
       "url": "https://vistaarnews.com/livetv-stream/test.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Zainabia Channel",
+      "url": "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8",
       "reason": "HTTP 404"
     },
     {
