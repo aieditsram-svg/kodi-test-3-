@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25 19:00 UTC",
-  "fingerprint": "e8e2dec3dfe52d650a2a8e920483d893",
+  "updated_at": "2026-12-25 23:22 UTC",
+  "fingerprint": "635cf57864dde9032f7745dde9f3f4c8",
   "total": 1837,
-  "working": 1618,
-  "in_grace_period": 7,
-  "dead": 219,
-  "hd_channels": 644,
+  "working": 1619,
+  "in_grace_period": 13,
+  "dead": 218,
+  "hd_channels": 642,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 87,
-      "hd": 45
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 717,
-      "working": 634,
+      "working": 636,
       "hd": 232
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 121,
-      "hd": 50
+      "working": 120,
+      "hd": 49
     },
     "Marathi": {
       "total": 45,
@@ -250,6 +250,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Bharat AtoZ (720p)",
+      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Bharat Express (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlBHARATEXPRESS/index.m3u8",
       "reason": "HTTP 403"
@@ -303,11 +308,6 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal TV (576p)",
-      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -577,6 +577,11 @@
     {
       "name": "KBC News (1080p)",
       "url": "https://stream.ottlive.co.in/kbcnews/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Kerala Today TV (1080p)",
+      "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -958,16 +963,6 @@
       "name": "Shemaroo Marathi Bana (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSHEMAROOMARATHIBANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
