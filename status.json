@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25 12:41 UTC",
-  "fingerprint": "5486def9b6b3b173e92fb1ae00155c3d",
+  "updated_at": "2026-12-25 19:00 UTC",
+  "fingerprint": "e8e2dec3dfe52d650a2a8e920483d893",
   "total": 1837,
-  "working": 1619,
-  "in_grace_period": 15,
-  "dead": 218,
-  "hd_channels": 643,
+  "working": 1618,
+  "in_grace_period": 7,
+  "dead": 219,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 86,
-      "hd": 44
+      "working": 87,
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 717,
-      "working": 636,
-      "hd": 233
+      "working": 634,
+      "hd": 232
     },
     "Kannada": {
       "total": 70,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 160,
       "working": 148,
-      "hd": 53
+      "hd": 54
     },
     "Santali": {
       "total": 2,
@@ -260,11 +260,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -310,6 +305,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Dangal TV (576p)",
+      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "DD Arun Prabha (576p)",
       "url": "https://fta.ektv.in/live/203/master.m3u8",
       "reason": "HTTP 404"
@@ -327,11 +327,6 @@
     {
       "name": "Dhool TV (576p)",
       "url": "https://fta.ektv.in/live/631/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Dhoom Music (576p)",
-      "url": "https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -665,6 +660,11 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "ME24 Tamil (720p)",
+      "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "Mercy TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMERCYTV/index.m3u8",
       "reason": "HTTP 403"
@@ -960,6 +960,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -1178,11 +1188,6 @@
       "name": "Zee Uttar Pradesh/Uttarakhand (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlZEEUPUK/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "ME24 Tamil (720p)",
-      "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
