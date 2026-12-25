@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25 00:07 UTC",
-  "fingerprint": "af3948d083f7f0bfd266f63c3a7d3e4c",
+  "updated_at": "2026-12-25 05:49 UTC",
+  "fingerprint": "357661e3de2adff6adfa6c28c987f256",
   "total": 1835,
-  "working": 1620,
-  "in_grace_period": 12,
-  "dead": 215,
-  "hd_channels": 643,
+  "working": 1617,
+  "in_grace_period": 15,
+  "dead": 218,
+  "hd_channels": 642,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 87,
+      "working": 86,
       "hd": 43
     },
     "Bhojpuri": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 123,
-      "hd": 51
+      "working": 121,
+      "hd": 50
     },
     "Marathi": {
       "total": 45,
@@ -173,6 +173,11 @@
       "name": "ABP Asmita (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlABPASMITA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "AJ Net News (576p)",
+      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -317,6 +322,11 @@
     {
       "name": "Dhool TV (576p)",
       "url": "https://fta.ektv.in/live/631/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Dhoom Music (576p)",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -558,6 +568,11 @@
       "name": "Kanak News (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/kanaknews/index.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Kannur Vision (1080p)",
+      "url": "https://stream.logichost.in/kannurvision/live/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Kappa TV (576p)",
