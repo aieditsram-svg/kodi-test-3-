@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26 03:09 UTC",
-  "fingerprint": "f57dc2e4ea73c908ac59ac3f41c39493",
+  "updated_at": "2026-12-26 09:48 UTC",
+  "fingerprint": "4cee87b7e0a466a88544533f6489b0f2",
   "total": 1837,
-  "working": 1618,
-  "in_grace_period": 15,
-  "dead": 219,
-  "hd_channels": 641,
+  "working": 1620,
+  "in_grace_period": 18,
+  "dead": 217,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 87,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 717,
-      "working": 636,
-      "hd": 232
+      "working": 635,
+      "hd": 233
     },
     "Kannada": {
       "total": 70,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 120,
-      "hd": 49
+      "working": 122,
+      "hd": 50
     },
     "Marathi": {
       "total": 45,
@@ -74,8 +74,8 @@
     },
     "Other": {
       "total": 26,
-      "working": 19,
-      "hd": 11
+      "working": 20,
+      "hd": 12
     },
     "Punjabi": {
       "total": 160,
@@ -90,7 +90,7 @@
     "Tamil": {
       "total": 162,
       "working": 140,
-      "hd": 67
+      "hd": 65
     },
     "Telugu": {
       "total": 182,
@@ -173,11 +173,6 @@
       "name": "ABP Asmita (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlABPASMITA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -312,6 +307,11 @@
     {
       "name": "DD Arun Prabha (576p)",
       "url": "https://fta.ektv.in/live/203/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "DD Kashir (576p)",
+      "url": "https://fta.ektv.in/live/248/master.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -635,6 +635,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Manoranjan TV (576p)",
+      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Mantavya News (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlMANTAVYA24X7NEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -668,11 +673,6 @@
       "name": "ME24 Tamil (720p)",
       "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
       "reason": "TimeoutError"
-    },
-    {
-      "name": "Media Today News HD (1080p)",
-      "url": "https://live.skystream.in/live/mediatday/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Mercy TV (576p)",
@@ -807,7 +807,7 @@
     {
       "name": "Powran Media (720p) [Not 24/7]",
       "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -1018,16 +1018,6 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Steelbird Music (720p) [Not 24/7]",
-      "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
