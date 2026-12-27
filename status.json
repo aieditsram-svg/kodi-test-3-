@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27 09:15 UTC",
-  "fingerprint": "6b0ec2ba16e7dee3f1e5cee8b1334e02",
+  "updated_at": "2026-12-27 16:12 UTC",
+  "fingerprint": "b4e7f3ffa588c73d70372d1cde5c7ed3",
   "total": 1842,
-  "working": 1625,
-  "in_grace_period": 28,
-  "dead": 217,
-  "hd_channels": 648,
+  "working": 1622,
+  "in_grace_period": 14,
+  "dead": 220,
+  "hd_channels": 645,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 101,
       "working": 88,
-      "hd": 45
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -30,7 +30,7 @@
     "English": {
       "total": 147,
       "working": 132,
-      "hd": 59
+      "hd": 58
     },
     "Gujarati": {
       "total": 47,
@@ -39,13 +39,13 @@
     },
     "Hindi": {
       "total": 720,
-      "working": 637,
+      "working": 636,
       "hd": 233
     },
     "Kannada": {
       "total": 70,
-      "working": 62,
-      "hd": 26
+      "working": 61,
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 124,
-      "hd": 52
+      "working": 123,
+      "hd": 51
     },
     "Marathi": {
       "total": 46,
@@ -705,6 +705,11 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "Namma Bangalore (1080p)",
+      "url": "https://stream.ottlive.co.in/nammatv/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "NDTV India (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -713,6 +718,11 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "News 1 India (576p)",
@@ -787,6 +797,11 @@
     {
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Powran Media (720p) [Not 24/7]",
+      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
       "reason": "HTTP 403"
     },
     {
