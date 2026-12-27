@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27 02:29 UTC",
-  "fingerprint": "dd3e5eb4717ba78bc7ffd47a8c187708",
+  "updated_at": "2026-12-27 09:15 UTC",
+  "fingerprint": "6b0ec2ba16e7dee3f1e5cee8b1334e02",
   "total": 1842,
-  "working": 1623,
-  "in_grace_period": 16,
-  "dead": 219,
-  "hd_channels": 644,
+  "working": 1625,
+  "in_grace_period": 28,
+  "dead": 217,
+  "hd_channels": 648,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 101,
       "working": 88,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 720,
-      "working": 640,
+      "working": 637,
       "hd": 233
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 121,
-      "hd": 49
+      "working": 124,
+      "hd": 52
     },
     "Marathi": {
       "total": 46,
@@ -74,7 +74,7 @@
     },
     "Other": {
       "total": 26,
-      "working": 19,
+      "working": 20,
       "hd": 12
     },
     "Punjabi": {
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 138,
+      "working": 139,
       "hd": 67
     },
     "Telugu": {
@@ -258,6 +258,11 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Bharat Samachar (576p)",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -490,11 +495,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Hosanna TV (720p)",
-      "url": "https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -580,11 +580,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Kerala Today TV (1080p)",
-      "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
@@ -628,11 +623,6 @@
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
       "reason": "HTTP 400"
-    },
-    {
-      "name": "Malappuram Cable Vision (1080p)",
-      "url": "http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -725,11 +715,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Network Payyanur (576p)",
-      "url": "https://live.skystream.in/live/networkpayyanur/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
@@ -798,11 +783,6 @@
       "name": "Peppers TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Powervision TV (576p)",
@@ -968,6 +948,16 @@
       "name": "Shemaroo Marathi Bana (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSHEMAROOMARATHIBANA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
