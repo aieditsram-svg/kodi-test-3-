@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26 23:07 UTC",
-  "fingerprint": "67e065bc009f2d1ef2f90f2beb05a6e6",
-  "total": 1837,
-  "working": 1620,
-  "in_grace_period": 24,
-  "dead": 217,
+  "updated_at": "2026-12-27 02:29 UTC",
+  "fingerprint": "dd3e5eb4717ba78bc7ffd47a8c187708",
+  "total": 1842,
+  "working": 1623,
+  "in_grace_period": 16,
+  "dead": 219,
   "hd_channels": 644,
   "languages": {
     "Assamese": {
@@ -13,9 +13,9 @@
       "hd": 14
     },
     "Bengali": {
-      "total": 100,
-      "working": 86,
-      "hd": 45
+      "total": 101,
+      "working": 88,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -29,17 +29,17 @@
     },
     "English": {
       "total": 147,
-      "working": 133,
+      "working": 132,
       "hd": 59
     },
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 16
+      "hd": 17
     },
     "Hindi": {
-      "total": 717,
-      "working": 636,
+      "total": 720,
+      "working": 640,
       "hd": 233
     },
     "Kannada": {
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 122,
-      "hd": 50
+      "working": 121,
+      "hd": 49
     },
     "Marathi": {
-      "total": 45,
-      "working": 40,
-      "hd": 17
+      "total": 46,
+      "working": 41,
+      "hd": 18
     },
     "Nepali": {
       "total": 6,
@@ -74,7 +74,7 @@
     },
     "Other": {
       "total": 26,
-      "working": 20,
+      "working": 19,
       "hd": 12
     },
     "Punjabi": {
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 139,
+      "working": 138,
       "hd": 67
     },
     "Telugu": {
@@ -99,7 +99,7 @@
     },
     "Urdu": {
       "total": 21,
-      "working": 19,
+      "working": 18,
       "hd": 6
     }
   },
@@ -190,6 +190,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Angel TV (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Asianet Cinema (576p)",
       "url": "https://b-tr1.planetcast.in/asianet/master.m3u8",
       "reason": "HTTP 401"
@@ -213,11 +218,6 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "B4U Music (576p)",
@@ -630,6 +630,11 @@
       "reason": "HTTP 400"
     },
     {
+      "name": "Malappuram Cable Vision (1080p)",
+      "url": "http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Manoranjan TV (576p)",
       "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
       "reason": "HTTP 404"
@@ -720,13 +725,13 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "News 1 India (576p)",
-      "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
+      "name": "Network Payyanur (576p)",
+      "url": "https://live.skystream.in/live/networkpayyanur/index.m3u8",
       "reason": "HTTP 404"
     },
     {
       "name": "News 1 India (576p)",
-      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -925,11 +930,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Sangeet Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Sangeet Marathi (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8",
       "reason": "HTTP 403"
@@ -1035,6 +1035,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "SVBC 4 (576p)",
+      "url": "https://fta.ektv.in/live/621/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Swadesh News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSWADESHNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -1127,6 +1132,11 @@
     {
       "name": "Vistaar News (576p)",
       "url": "https://vistaarnews.com/livetv-stream/test.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Zainabia Channel",
+      "url": "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8",
       "reason": "HTTP 404"
     },
     {
