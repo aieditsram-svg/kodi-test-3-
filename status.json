@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28 06:38 UTC",
-  "fingerprint": "2f3de280d9141d33a99e15e839794d40",
-  "total": 1835,
-  "working": 1626,
-  "in_grace_period": 21,
-  "dead": 209,
-  "hd_channels": 647,
+  "updated_at": "2026-12-28 17:13 UTC",
+  "fingerprint": "69b3423b55927cd23fcf8b88edd7e264",
+  "total": 1842,
+  "working": 1627,
+  "in_grace_period": 12,
+  "dead": 215,
+  "hd_channels": 648,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 87,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -28,9 +28,9 @@
       "hd": 1
     },
     "English": {
-      "total": 146,
-      "working": 131,
-      "hd": 57
+      "total": 153,
+      "working": 139,
+      "hd": 60
     },
     "Gujarati": {
       "total": 47,
@@ -38,14 +38,14 @@
       "hd": 17
     },
     "Hindi": {
-      "total": 715,
-      "working": 637,
-      "hd": 234
+      "total": 721,
+      "working": 641,
+      "hd": 236
     },
     "Kannada": {
       "total": 70,
       "working": 62,
-      "hd": 26
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
@@ -53,7 +53,7 @@
       "hd": 1
     },
     "Malayalam": {
-      "total": 147,
+      "total": 148,
       "working": 124,
       "hd": 52
     },
@@ -70,7 +70,7 @@
     "Odia": {
       "total": 33,
       "working": 29,
-      "hd": 12
+      "hd": 11
     },
     "Other": {
       "total": 26,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 149,
+      "working": 147,
       "hd": 54
     },
     "Santali": {
@@ -88,18 +88,18 @@
       "hd": 1
     },
     "Tamil": {
-      "total": 162,
-      "working": 140,
-      "hd": 67
+      "total": 165,
+      "working": 141,
+      "hd": 68
     },
     "Telugu": {
-      "total": 182,
-      "working": 160,
+      "total": 183,
+      "working": 161,
       "hd": 62
     },
     "Urdu": {
       "total": 21,
-      "working": 18,
+      "working": 19,
       "hd": 6
     }
   },
@@ -150,6 +150,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "AJ Net News (576p)",
+      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -168,6 +173,11 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Angel TV (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Cinema (576p)",
@@ -193,11 +203,6 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "B4U Music (576p)",
@@ -233,6 +238,11 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Bharat Samachar (576p)",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -592,7 +602,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -675,6 +685,16 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "Namdhari (404p) [Not 24/7]",
+      "url": "https://namdhari.tv/live/sbs1.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Namdhari TV (576p)",
+      "url": "https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "NDTV India (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -737,6 +757,11 @@
     {
       "name": "Non Stop Bharat (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "OM TV (576p)",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -925,6 +950,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -1082,11 +1117,6 @@
     {
       "name": "Vistaar News (576p)",
       "url": "https://vistaarnews.com/livetv-stream/test.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Zainabia Channel",
-      "url": "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8",
       "reason": "HTTP 404"
     },
     {
