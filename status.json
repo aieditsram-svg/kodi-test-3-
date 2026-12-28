@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27 20:39 UTC",
-  "fingerprint": "fe650eace7ee49990cc8c28452d4aba7",
+  "updated_at": "2026-12-28 00:14 UTC",
+  "fingerprint": "f15b2e6ca899a27a21aa8e89b481746e",
   "total": 1842,
   "working": 1626,
-  "in_grace_period": 15,
+  "in_grace_period": 35,
   "dead": 216,
-  "hd_channels": 646,
+  "hd_channels": 645,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 101,
-      "working": 87,
+      "working": 88,
       "hd": 43
     },
     "Bhojpuri": {
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 720,
-      "working": 638,
-      "hd": 233
+      "working": 637,
+      "hd": 232
     },
     "Kannada": {
       "total": 70,
@@ -910,11 +910,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Sangeet Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Sangeet Marathi (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8",
       "reason": "HTTP 403"
@@ -1093,6 +1088,11 @@
       "name": "TV5 News (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlTV5NEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "UP NOW (720p)",
+      "url": "http://45.122.122.61:8080/UPNOW/video.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Valam TV Dayro (576p)",
