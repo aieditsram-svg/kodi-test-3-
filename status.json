@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29 16:29 UTC",
-  "fingerprint": "9d2caa4e77a9ac1d8c254f5186382cec",
+  "updated_at": "2026-12-29 22:19 UTC",
+  "fingerprint": "2861afd527b0d1fccdad325442471a42",
   "total": 1839,
-  "working": 1629,
-  "in_grace_period": 52,
-  "dead": 210,
-  "hd_channels": 648,
+  "working": 1626,
+  "in_grace_period": 16,
+  "dead": 213,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 86,
-      "hd": 45
+      "working": 85,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 153,
-      "working": 139,
-      "hd": 59
+      "working": 138,
+      "hd": 58
     },
     "Gujarati": {
       "total": 47,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 642,
-      "hd": 236
+      "working": 640,
+      "hd": 235
     },
     "Kannada": {
       "total": 70,
@@ -455,6 +455,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "HSTV (720p)",
+      "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -558,6 +563,11 @@
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Kolkata TV (576p)",
+      "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Laxmi TV Gujarati (576p)",
@@ -983,6 +993,11 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "SRK TV (1080p)",
+      "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Suriyan TV (576p)",
