@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29 08:09 UTC",
-  "fingerprint": "ca7e1170a996acb6cd0421c78bc5f3e2",
+  "updated_at": "2026-12-29 16:29 UTC",
+  "fingerprint": "9d2caa4e77a9ac1d8c254f5186382cec",
   "total": 1839,
   "working": 1629,
-  "in_grace_period": 18,
+  "in_grace_period": 52,
   "dead": 210,
   "hd_channels": 648,
   "languages": {
@@ -30,7 +30,7 @@
     "English": {
       "total": 153,
       "working": 139,
-      "hd": 60
+      "hd": 59
     },
     "Gujarati": {
       "total": 47,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 643,
-      "hd": 235
+      "working": 642,
+      "hd": 236
     },
     "Kannada": {
       "total": 70,
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 165,
-      "working": 143,
+      "working": 144,
       "hd": 68
     },
     "Telugu": {
@@ -735,6 +735,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "News Nation 81 (1080p)",
+      "url": "https://live.newsnation81.com/newsnation81/newsnation81/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News State UP & UK (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWSSTATEUPUK/index.m3u8",
       "reason": "HTTP 404"
@@ -868,11 +873,6 @@
       "name": "Sai TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSAITV/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Sai TV",
-      "url": "https://account31.livebox.co.in/saitvhls/live.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Sakshi TV (576p)",
@@ -1012,7 +1012,7 @@
     {
       "name": "Taaza TV (576p)",
       "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Taaza TV (576p)",
