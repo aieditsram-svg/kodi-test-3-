@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30 02:47 UTC",
-  "fingerprint": "83ecf2d78e9dc234b1cf4071e61c414c",
+  "updated_at": "2026-12-30 09:56 UTC",
+  "fingerprint": "c502c03900f2ce989aaa324a6367ef7a",
   "total": 1838,
   "working": 1621,
-  "in_grace_period": 12,
+  "in_grace_period": 16,
   "dead": 217,
   "hd_channels": 644,
   "languages": {
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 86,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 638,
+      "working": 639,
       "hd": 234
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 123,
-      "hd": 51
+      "working": 122,
+      "hd": 50
     },
     "Marathi": {
       "total": 44,
@@ -272,6 +272,11 @@
     {
       "name": "Chintpurni Live (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCHINTPURNILIVE/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "City Channel HD (1080p)",
+      "url": "https://live.skystream.in/live/citytv2924/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1043,11 +1048,6 @@
       "name": "T News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HTNEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Taaza TV (576p)",
-      "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Taaza TV (576p)",
