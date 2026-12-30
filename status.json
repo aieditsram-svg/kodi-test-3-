@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30 17:25 UTC",
-  "fingerprint": "76f81f937e56224532c065a7b922b769",
+  "updated_at": "2026-12-30 22:51 UTC",
+  "fingerprint": "6fe28d564f424c9c995404a50589edff",
   "total": 1838,
   "working": 1622,
-  "in_grace_period": 71,
+  "in_grace_period": 70,
   "dead": 216,
-  "hd_channels": 648,
+  "hd_channels": 645,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 86,
-      "hd": 45
+      "working": 85,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 640,
+      "working": 641,
       "hd": 237
     },
     "Kannada": {
@@ -70,7 +70,7 @@
     "Odia": {
       "total": 33,
       "working": 26,
-      "hd": 11
+      "hd": 10
     },
     "Other": {
       "total": 23,
@@ -95,7 +95,7 @@
     "Telugu": {
       "total": 183,
       "working": 161,
-      "hd": 63
+      "hd": 62
     },
     "Urdu": {
       "total": 21,
@@ -142,7 +142,7 @@
     {
       "name": "ABN Andhra Jyoti (720p)",
       "url": "https://mumbai-edge.smartplaytv.in/ABNAJ/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "ABP Asmita (576p)",
@@ -152,7 +152,7 @@
     {
       "name": "AJ Net News (576p)",
       "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -233,11 +233,6 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -848,6 +843,11 @@
       "name": "Puthiya Thalaimurai (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPUTHIYATHALAIMURAI/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "R Plus (768p)",
+      "url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "R Plus Gold (576p)",
