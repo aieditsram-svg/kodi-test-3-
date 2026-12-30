@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30 09:56 UTC",
-  "fingerprint": "c502c03900f2ce989aaa324a6367ef7a",
+  "updated_at": "2026-12-30 17:25 UTC",
+  "fingerprint": "76f81f937e56224532c065a7b922b769",
   "total": 1838,
-  "working": 1621,
-  "in_grace_period": 16,
-  "dead": 217,
-  "hd_channels": 644,
+  "working": 1622,
+  "in_grace_period": 71,
+  "dead": 216,
+  "hd_channels": 648,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -29,23 +29,23 @@
     },
     "English": {
       "total": 153,
-      "working": 138,
-      "hd": 59
+      "working": 139,
+      "hd": 60
     },
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 17
+      "hd": 18
     },
     "Hindi": {
       "total": 721,
-      "working": 639,
-      "hd": 234
+      "working": 640,
+      "hd": 237
     },
     "Kannada": {
       "total": 70,
       "working": 62,
-      "hd": 26
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
@@ -95,7 +95,7 @@
     "Telugu": {
       "total": 183,
       "working": 161,
-      "hd": 62
+      "hd": 63
     },
     "Urdu": {
       "total": 21,
@@ -468,11 +468,6 @@
       "name": "HNN 24x7 (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "HSTV (720p)",
-      "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
-      "reason": "HTTP 504"
     },
     {
       "name": "IBC 24 (576p)",
@@ -937,7 +932,7 @@
     {
       "name": "Sarv Dharam Sangam (720p)",
       "url": "https://live.castmaxcloud.com/live/sdsangam2.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Sathiyam TV (576p)",
