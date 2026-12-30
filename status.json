@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29 22:19 UTC",
-  "fingerprint": "2861afd527b0d1fccdad325442471a42",
-  "total": 1839,
-  "working": 1626,
-  "in_grace_period": 16,
-  "dead": 213,
-  "hd_channels": 646,
+  "updated_at": "2026-12-30 02:47 UTC",
+  "fingerprint": "83ecf2d78e9dc234b1cf4071e61c414c",
+  "total": 1838,
+  "working": 1621,
+  "in_grace_period": 12,
+  "dead": 217,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 85,
+      "working": 86,
       "hd": 44
     },
     "Bhojpuri": {
@@ -30,7 +30,7 @@
     "English": {
       "total": 153,
       "working": 138,
-      "hd": 58
+      "hd": 59
     },
     "Gujarati": {
       "total": 47,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 640,
-      "hd": 235
+      "working": 638,
+      "hd": 234
     },
     "Kannada": {
       "total": 70,
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 124,
-      "hd": 52
+      "working": 123,
+      "hd": 51
     },
     "Marathi": {
-      "total": 45,
-      "working": 41,
-      "hd": 17
+      "total": 44,
+      "working": 40,
+      "hd": 16
     },
     "Nepali": {
       "total": 6,
@@ -69,7 +69,7 @@
     },
     "Odia": {
       "total": 33,
-      "working": 28,
+      "working": 26,
       "hd": 11
     },
     "Other": {
@@ -235,6 +235,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Bharat Samachar (576p)",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -303,6 +308,11 @@
       "name": "Dhool TV (576p)",
       "url": "https://fta.ektv.in/live/631/master.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Ekamra Bharat Odia (400p)",
+      "url": "https://live.ekamraott.com/bharat/bharat/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Enterr 10 Bangla (576p)",
@@ -457,7 +467,7 @@
     {
       "name": "HSTV (720p)",
       "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 504"
     },
     {
       "name": "IBC 24 (576p)",
@@ -765,6 +775,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "One Paschima (400p)",
+      "url": "https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Only Bharat (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8",
       "reason": "HTTP 403"
@@ -798,6 +813,11 @@
       "name": "Pratham News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPRATHAMNEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Prime News (1080p)",
+      "url": "https://stream.ottlive.co.in/primenews/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Prime News (576p)",
@@ -900,11 +920,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Sangeet Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Sangeet Marathi (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8",
       "reason": "HTTP 403"
@@ -998,6 +1013,11 @@
       "name": "SRK TV (1080p)",
       "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
