@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02 00:56 UTC",
-  "fingerprint": "9a958d99a4ed84b7a58f1665424a76cc",
+  "updated_at": "2027-01-02 07:25 UTC",
+  "fingerprint": "5c9f0f0932875ef3bf056c9164b67a1a",
   "total": 1838,
-  "working": 1616,
-  "in_grace_period": 13,
-  "dead": 222,
-  "hd_channels": 640,
+  "working": 1620,
+  "in_grace_period": 15,
+  "dead": 218,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 84,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 153,
-      "working": 138,
-      "hd": 58
+      "working": 139,
+      "hd": 59
     },
     "Gujarati": {
       "total": 47,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 640,
-      "hd": 233
+      "working": 644,
+      "hd": 236
     },
     "Kannada": {
       "total": 70,
@@ -55,7 +55,7 @@
     "Malayalam": {
       "total": 148,
       "working": 122,
-      "hd": 52
+      "hd": 51
     },
     "Marathi": {
       "total": 44,
@@ -217,11 +217,6 @@
     {
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Bharat AtoZ (720p)",
-      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -465,19 +460,9 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "HSTV (720p)",
-      "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Ind 24 (720p)",
-      "url": "https://livestream.jswk.online/ind24/live/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "India News (576p)",
@@ -555,11 +540,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "KCN Kasargod (576p)",
-      "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
@@ -607,7 +587,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -1071,11 +1051,6 @@
     },
     {
       "name": "Taaza TV (576p)",
-      "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Taaza TV (576p)",
       "url": "https://tvsen7.aynaott.com/TaazaTV/index.m3u8",
       "reason": "HTTP 403"
     },
@@ -1137,6 +1112,11 @@
     {
       "name": "Vasanth TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/VasanthTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "VBC News (1080p)",
+      "url": "https://live.skystream.in/live/vbcthdpza/index.m3u8",
       "reason": "HTTP 404"
     },
     {
